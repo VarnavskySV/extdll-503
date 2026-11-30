@@ -1,0 +1,1 @@
+<CHECK stationcode="10" restaurantcode="143500001" cashservername="ST10_MIDSERV"  generateddatetime="2016-11-08T09:05:55" chmode="1" locale="1049"><EXTINFO reservation="">  <INTERFACES current="1">    <INTERFACE type="PDS" id="1" mode="1">      <HOLDERS>        <ITEM cardcode="442357110"/>      </HOLDERS>    </INTERFACE>  </INTERFACES></EXTINFO></CHECK>

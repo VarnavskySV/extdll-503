@@ -1,0 +1,1134 @@
+Turbo Dump  Version 5.0.16.6 Copyright (c) 1988, 1999 Inprise Corporation
+                    Display of File EXTDLL.DLL
+
+Old Executable Header
+
+DOS File Size                                      AB000h  (700416. )
+Load Image Size                                      210h  (   528. )
+Relocation Table entry count                          0000h  (     0. )
+Relocation Table address                              0040h  (    64. )
+Size of header record      (in paragraphs)            0004h  (     4. )
+Minimum Memory Requirement (in paragraphs)            000Fh  (    15. )
+Maximum Memory Requirement (in paragraphs)            FFFFh  ( 65535. )
+File load checksum                                    0000h  (     0. )
+Overlay Number                                        001Ah  (    26. )
+
+Initial Stack Segment  (SS:SP)			  0000:00B8
+Program Entry Point    (CS:IP)			  0000:0000
+
+
+Portable Executable (PE) File
+
+Header base: 00000100
+
+CPU type                 80386
+Flags                    A18E [ executable 32bit library ]
+DLL flags                0001 [ ProcInit ]
+Linker Version           2.19
+Time stamp               2A425E19 : Sat Jun 20 06:22:17 1992
+O/S Version              1.0
+User Version             0.0
+Subsystem Version        4.0
+Subsystem                0002 [ Windows GUI ]
+Object count             00000007
+Symbols offset           00000000
+Symbols count            00000000
+Optional header size     00E0
+Magic #                  10B
+Code size                00091600
+Init Data size           00019600
+Uninit Data size         00000000
+Entry RVA                000914A4
+Image base               00400000
+Code base                00001000
+Data base                00093000
+Object/File align        00001000/00000200
+Reserved                 00000000
+Image size               000B1000
+Header size              00000400
+Checksum                 00000000
+Stack reserve/commit     00000000/00000000
+Heap reserve/commit      00100000/00001000
+Number interesting RVAs  00000010
+Name                   RVA       Size  
+------------------  --------  --------
+Exports             0009A000  000001F8
+Imports             00097000  00002394
+Resources           000A7000  00009600
+Exceptions          00000000  00000000
+Security            00000000  00000000
+Fixups              0009B000  0000B634
+Debug               00000000  00000000
+Description         00000000  00000000
+TLS                 00000000  00000000
+Callbacks           00000000  00000000
+reserved            00000000  00000000
+reserved            00000000  00000000
+reserved            00000000  00000000
+reserved            00000000  00000000
+reserved            00000000  00000000
+
+Object table:
+#   Name      VirtSize    RVA     PhysSize  Phys off  Flags   
+--  --------  --------  --------  --------  --------  --------
+01  CODE      000915CC  00001000  00091600  00000400  60000020 [CER]
+02  DATA      00002020  00093000  00002200  00091A00  C0000040 [IRW]
+03  BSS       00000DED  00096000  00000000  00093C00  C0000000 [RW]
+04  .idata    00002394  00097000  00002400  00093C00  C0000040 [IRW]
+05  .edata    000001F8  0009A000  00000200  00096000  50000040 [IRS]
+06  .reloc    0000B634  0009B000  0000B800  00096200  50000040 [IRS]
+07  .rsrc     00009600  000A7000  00009600  000A1A00  50000040 [IRS]
+
+Key to section flags:
+  C - contains code
+  E - executable
+  I - contains initialized data
+  R - readable
+  S - shareable
+  W - writeable
+
+******************************************************************************
+Section:             Import
+  ImportLookUpTblRVA:00000000
+  Time Stamp:        00000000
+  Forwarder Chain:   00000000 (index of first forwarder reference)
+
+Imports from kernel32.dll
+                  GetCurrentThreadId
+                  DeleteCriticalSection
+                  LeaveCriticalSection
+                  EnterCriticalSection
+                  InitializeCriticalSection
+                  VirtualFree
+                  VirtualAlloc
+                  LocalFree
+                  LocalAlloc
+                  InterlockedDecrement
+                  InterlockedIncrement
+                  VirtualQuery
+                  WideCharToMultiByte
+                  MultiByteToWideChar
+                  lstrlenA
+                  lstrcpynA
+                  lstrcpyA
+                  LoadLibraryExA
+                  GetThreadLocale
+                  GetStartupInfoA
+                  GetProcAddress
+                  GetModuleHandleA
+                  GetModuleFileNameA
+                  GetLocaleInfoA
+                  GetLastError
+                  GetCommandLineA
+                  FreeLibrary
+                  FindFirstFileA
+                  FindClose
+                  CreateDirectoryA
+                  ExitProcess
+                  ExitThread
+                  CreateThread
+                  WriteFile
+                  UnhandledExceptionFilter
+                  SetFilePointer
+                  SetEndOfFile
+                  RtlUnwind
+                  ReadFile
+                  RaiseException
+                  GetStdHandle
+                  GetFileSize
+                  GetFileType
+                  CreateFileA
+                  CloseHandle
+
+Imports from user32.dll
+                  GetKeyboardType
+                  LoadStringA
+                  MessageBoxA
+                  CharNextA
+
+Imports from advapi32.dll
+                  RegQueryValueExA
+                  RegOpenKeyExA
+                  RegCloseKey
+
+Imports from oleaut32.dll
+                  SafeArrayPutElement
+                  SafeArrayPtrOfIndex
+                  SafeArrayGetElement
+                  SafeArrayUnaccessData
+                  SafeArrayAccessData
+                  SafeArrayGetUBound
+                  SafeArrayRedim
+                  SafeArrayCreate
+                  VariantChangeTypeEx
+                  VariantCopyInd
+                  VariantClear
+                  SysStringLen
+                  SysFreeString
+                  SysReAllocStringLen
+                  SysAllocStringLen
+
+Imports from kernel32.dll
+                  TlsSetValue
+                  TlsGetValue
+                  TlsFree
+                  TlsAlloc
+                  LocalFree
+                  LocalAlloc
+                  GetModuleFileNameA
+
+Imports from advapi32.dll
+                  RegQueryValueExA
+                  RegOpenKeyExA
+                  RegCloseKey
+
+Imports from kernel32.dll
+                  lstrcpyA
+                  WritePrivateProfileStringA
+                  WriteFile
+                  WideCharToMultiByte
+                  WaitForSingleObject
+                  VirtualQuery
+                  VirtualAlloc
+                  Sleep
+                  SizeofResource
+                  SetThreadLocale
+                  SetFilePointer
+                  SetEvent
+                  SetErrorMode
+                  SetEndOfFile
+                  ResumeThread
+                  ResetEvent
+                  ReadFile
+                  MultiByteToWideChar
+                  MulDiv
+                  LockResource
+                  LoadResource
+                  LoadLibraryA
+                  LeaveCriticalSection
+                  InitializeCriticalSection
+                  GlobalUnlock
+                  GlobalReAlloc
+                  GlobalHandle
+                  GlobalLock
+                  GlobalFree
+                  GlobalDeleteAtom
+                  GlobalAlloc
+                  GlobalAddAtomA
+                  GetVersionExA
+                  GetVersion
+                  GetTimeZoneInformation
+                  GetTickCount
+                  GetThreadLocale
+                  GetTempPathA
+                  GetSystemInfo
+                  GetProcAddress
+                  GetPrivateProfileStringA
+                  GetModuleHandleA
+                  GetModuleFileNameA
+                  GetLocaleInfoA
+                  GetLocalTime
+                  GetLastError
+                  GetFileSize
+                  GetFileAttributesA
+                  GetExitCodeThread
+                  GetDiskFreeSpaceA
+                  GetDateFormatA
+                  GetCurrentThreadId
+                  GetCurrentProcessId
+                  GetCPInfo
+                  FreeResource
+                  InterlockedIncrement
+                  InterlockedExchange
+                  InterlockedDecrement
+                  FreeLibrary
+                  FormatMessageA
+                  FindResourceA
+                  FindNextFileA
+                  FindFirstFileA
+                  FindClose
+                  FileTimeToLocalFileTime
+                  FileTimeToDosDateTime
+                  EnumCalendarInfoA
+                  EnterCriticalSection
+                  DeleteCriticalSection
+                  CreateThread
+                  CreateFileA
+                  CreateEventA
+                  CreateDirectoryA
+                  CompareStringA
+                  CloseHandle
+
+Imports from gdi32.dll
+                  UnrealizeObject
+                  StretchBlt
+                  SetWindowOrgEx
+                  SetWinMetaFileBits
+                  SetViewportOrgEx
+                  SetTextColor
+                  SetStretchBltMode
+                  SetROP2
+                  SetPixel
+                  SetMapMode
+                  SetEnhMetaFileBits
+                  SetDIBColorTable
+                  SetBrushOrgEx
+                  SetBkMode
+                  SetBkColor
+                  SelectPalette
+                  SelectObject
+                  SaveDC
+                  RestoreDC
+                  Rectangle
+                  RectVisible
+                  RealizePalette
+                  Polyline
+                  PlayEnhMetaFile
+                  PatBlt
+                  MoveToEx
+                  MaskBlt
+                  LineTo
+                  LPtoDP
+                  IntersectClipRect
+                  GetWindowOrgEx
+                  GetWinMetaFileBits
+                  GetTextMetricsA
+                  GetTextExtentPoint32A
+                  GetSystemPaletteEntries
+                  GetStockObject
+                  GetPixel
+                  GetPaletteEntries
+                  GetObjectA
+                  GetEnhMetaFilePaletteEntries
+                  GetEnhMetaFileHeader
+                  GetEnhMetaFileBits
+                  GetDeviceCaps
+                  GetDIBits
+                  GetDIBColorTable
+                  GetDCOrgEx
+                  GetCurrentPositionEx
+                  GetClipBox
+                  GetBrushOrgEx
+                  GetBitmapBits
+                  ExcludeClipRect
+                  DeleteObject
+                  DeleteEnhMetaFile
+                  DeleteDC
+                  CreateSolidBrush
+                  CreatePenIndirect
+                  CreatePalette
+                  CreateHalftonePalette
+                  CreateFontIndirectA
+                  CreateDIBitmap
+                  CreateDIBSection
+                  CreateCompatibleDC
+                  CreateCompatibleBitmap
+                  CreateBrushIndirect
+                  CreateBitmap
+                  CopyEnhMetaFileA
+                  BitBlt
+
+Imports from user32.dll
+                  WindowFromPoint
+                  WinHelpA
+                  WaitMessage
+                  UpdateWindow
+                  UnregisterClassA
+                  UnhookWindowsHookEx
+                  TranslateMessage
+                  TranslateMDISysAccel
+                  TrackPopupMenu
+                  SystemParametersInfoA
+                  ShowWindow
+                  ShowScrollBar
+                  ShowOwnedPopups
+                  ShowCursor
+                  SetWindowsHookExA
+                  SetWindowTextA
+                  SetWindowPos
+                  SetWindowPlacement
+                  SetWindowLongA
+                  SetTimer
+                  SetScrollRange
+                  SetScrollPos
+                  SetScrollInfo
+                  SetRect
+                  SetPropA
+                  SetMenuItemInfoA
+                  SetMenu
+                  SetForegroundWindow
+                  SetFocus
+                  SetCursor
+                  SetClassLongA
+                  SetCapture
+                  SetActiveWindow
+                  SendMessageA
+                  ScrollWindow
+                  ScreenToClient
+                  RemovePropA
+                  RemoveMenu
+                  ReleaseDC
+                  ReleaseCapture
+                  RegisterWindowMessageA
+                  RegisterClipboardFormatA
+                  RegisterClassA
+                  PtInRect
+                  PostQuitMessage
+                  PostMessageA
+                  PeekMessageA
+                  OffsetRect
+                  OemToCharA
+                  MsgWaitForMultipleObjects
+                  MessageBoxA
+                  MapWindowPoints
+                  MapVirtualKeyA
+                  LoadStringA
+                  LoadKeyboardLayoutA
+                  LoadIconA
+                  LoadCursorA
+                  LoadBitmapA
+                  KillTimer
+                  IsZoomed
+                  IsWindowVisible
+                  IsWindowEnabled
+                  IsWindow
+                  IsRectEmpty
+                  IsIconic
+                  IsDialogMessageA
+                  IsChild
+                  InvalidateRect
+                  IntersectRect
+                  InsertMenuItemA
+                  InsertMenuA
+                  InflateRect
+                  GetWindowThreadProcessId
+                  GetWindowTextA
+                  GetWindowRect
+                  GetWindowPlacement
+                  GetWindowLongA
+                  GetWindowDC
+                  GetTopWindow
+                  GetSystemMetrics
+                  GetSystemMenu
+                  GetSysColor
+                  GetSubMenu
+                  GetScrollRange
+                  GetScrollPos
+                  GetScrollInfo
+                  GetPropA
+                  GetParent
+                  GetWindow
+                  GetMenuStringA
+                  GetMenuState
+                  GetMenuItemInfoA
+                  GetMenuItemID
+                  GetMenuItemCount
+                  GetMenu
+                  GetLastActivePopup
+                  GetKeyboardState
+                  GetKeyboardLayoutList
+                  GetKeyboardLayout
+                  GetKeyState
+                  GetKeyNameTextA
+                  GetIconInfo
+                  GetForegroundWindow
+                  GetFocus
+                  GetDesktopWindow
+                  GetDCEx
+                  GetDC
+                  GetCursorPos
+                  GetCursor
+                  GetClipboardData
+                  GetClientRect
+                  GetClassInfoA
+                  GetCapture
+                  GetActiveWindow
+                  FrameRect
+                  FindWindowA
+                  FillRect
+                  EqualRect
+                  EnumWindows
+                  EnumThreadWindows
+                  EndPaint
+                  EnableWindow
+                  EnableScrollBar
+                  EnableMenuItem
+                  DrawTextA
+                  DrawMenuBar
+                  DrawIconEx
+                  DrawIcon
+                  DrawFrameControl
+                  DrawEdge
+                  DispatchMessageA
+                  DestroyWindow
+                  DestroyMenu
+                  DestroyIcon
+                  DestroyCursor
+                  DeleteMenu
+                  DefWindowProcA
+                  DefMDIChildProcA
+                  DefFrameProcA
+                  CreateWindowExA
+                  CreatePopupMenu
+                  CreateMenu
+                  CreateIcon
+                  ClientToScreen
+                  CheckMenuItem
+                  CallWindowProcA
+                  CallNextHookEx
+                  BeginPaint
+                  CharNextA
+                  CharLowerBuffA
+                  CharLowerA
+                  CharUpperBuffA
+                  AdjustWindowRectEx
+                  ActivateKeyboardLayout
+
+Imports from ole32.dll
+                  CoCreateInstance
+                  CoGetMalloc
+                  CoUninitialize
+                  CoInitialize
+                  IsEqualGUID
+
+Imports from oleaut32.dll
+                  GetErrorInfo
+                  SysStringLen
+                  SysFreeString
+
+Imports from comctl32.dll
+                  ImageList_SetIconSize
+                  ImageList_GetIconSize
+                  ImageList_Write
+                  ImageList_Read
+                  ImageList_GetDragImage
+                  ImageList_DragShowNolock
+                  ImageList_SetDragCursorImage
+                  ImageList_DragMove
+                  ImageList_DragLeave
+                  ImageList_DragEnter
+                  ImageList_EndDrag
+                  ImageList_BeginDrag
+                  ImageList_Remove
+                  ImageList_DrawEx
+                  ImageList_Draw
+                  ImageList_GetBkColor
+                  ImageList_SetBkColor
+                  ImageList_ReplaceIcon
+                  ImageList_Add
+                  ImageList_GetImageCount
+                  ImageList_Destroy
+                  ImageList_Create
+
+Imports from shell32.dll
+                  ShellExecuteA
+
+******************************************************************************
+Section:             Exports
+  Flags:             00000000
+  Time Stamp:        00000000
+  Major Version:     0000
+  Minor Version:     0000
+
+Exports from Extdll.dll
+  19 exported name(s), 19 export addresse(s).  Ordinal base is 1.
+  Sorted by Name:
+    RVA      Ord. Hint Name
+    -------- ---- ---- ----
+    00091034    1 0000 CQFindA
+    0008E1E8   15 0001 CheckInfo
+    0008F830    8 0002 CheckInfoL
+    0008E3C4   17 0003 GetCardImage
+    00090F8C    2 0004 GetCardImageEx
+    0008FA04    7 0005 GetCardImageL
+    0008CEF4   19 0006 GetCardInfo
+    0008FD64    4 0007 GetCardInfoEx
+    0008E798   12 0008 GetCardInfoL
+    0008DA24   16 0009 GetCardMessage
+    0008F408   10 000A GetCardMessage2L
+    0008F61C    9 000B GetCardMessageL
+    0008E5DC   14 000C GetDiscLevelInfo
+    0008FBD4    6 000D GetDiscLevelInfoL
+    0008E684   13 000E GetDopInfo
+    0008D608   18 000F Transaction
+    0008EEF0   11 0010 TransactionL
+    0008FC7C    5 0011 TransactionPacketL
+    00090AC8    3 0012 TransactionsEx
+
+******************************************************************************
+Section:             Resources
+  Flags:             00000000
+  Time Stamp:        5A3483B8 : Sat Dec 16 09:23:52 2017
+  Major Version:     0000
+  Minor Version:     0000
+
+Resources:
+Type          Name                   Lang Id
+--------------------------------------------
+[0 named entries, 5 ID entries]
+type: Cursor (1)  (next directory @00000038)
+
+              [0 named entries, 7 ID entries]
+              type: Cursor (1)  (next directory @00000270)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000828)
+                                         Offset:    000A7D98
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Bitmap (2)  (next directory @00000288)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000838)
+                                         Offset:    000A7ECC
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Icon (3)  (next directory @000002A0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000848)
+                                         Offset:    000A8000
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Menu (4)  (next directory @000002B8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000858)
+                                         Offset:    000A8134
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Dialog (5)  (next directory @000002D0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000868)
+                                         Offset:    000A8268
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: String Table (6)  (next directory @000002E8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000878)
+                                         Offset:    000A839C
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Font Directory (7)  (next directory @00000300)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000888)
+                                         Offset:    000A84D0
+                                         Size:      00000134
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+type: Bitmap (2)  (next directory @00000080)
+
+              [21 named entries, 0 ID entries]
+              BBABORT  (next directory @00000318)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000898)
+                                         Offset:    000A8604
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBALL  (next directory @00000330)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008A8)
+                                         Offset:    000A87D4
+                                         Size:      000001E4
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBCANCEL  (next directory @00000348)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008B8)
+                                         Offset:    000A89B8
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBCLOSE  (next directory @00000360)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008C8)
+                                         Offset:    000A8B88
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBHELP  (next directory @00000378)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008D8)
+                                         Offset:    000A8D58
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBIGNORE  (next directory @00000390)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008E8)
+                                         Offset:    000A8F28
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBNO  (next directory @000003A8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000008F8)
+                                         Offset:    000A90F8
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBOK  (next directory @000003C0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000908)
+                                         Offset:    000A92C8
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBRETRY  (next directory @000003D8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000918)
+                                         Offset:    000A9498
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              BBYES  (next directory @000003F0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000928)
+                                         Offset:    000A9668
+                                         Size:      000001D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              CDROM  (next directory @00000408)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000938)
+                                         Offset:    000A9838
+                                         Size:      000000C0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              CLOSEDFOLDER  (next directory @00000420)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000948)
+                                         Offset:    000A98F8
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              CURRENTFOLDER  (next directory @00000438)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000958)
+                                         Offset:    000A99D8
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              EXECUTABLE  (next directory @00000450)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000968)
+                                         Offset:    000A9AB8
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              FLOPPY  (next directory @00000468)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000978)
+                                         Offset:    000A9B98
+                                         Size:      000000C0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              HARD  (next directory @00000480)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000988)
+                                         Offset:    000A9C58
+                                         Size:      000000C0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              KNOWNFILE  (next directory @00000498)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000998)
+                                         Offset:    000A9D18
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              NETWORK  (next directory @000004B0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009A8)
+                                         Offset:    000A9DF8
+                                         Size:      000000C0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              OPENFOLDER  (next directory @000004C8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009B8)
+                                         Offset:    000A9EB8
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              RAM  (next directory @000004E0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009C8)
+                                         Offset:    000A9F98
+                                         Size:      000000C0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              UNKNOWNFILE  (next directory @000004F8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009D8)
+                                         Offset:    000AA058
+                                         Size:      000000E0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+type: String Table (6)  (next directory @00000138)
+
+              [0 named entries, 22 ID entries]
+              type: Unknown (4075)  (next directory @00000510)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009E8)
+                                         Offset:    000AA138
+                                         Size:      000005D0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4076)  (next directory @00000528)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @000009F8)
+                                         Offset:    000AA708
+                                         Size:      0000040C
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4077)  (next directory @00000540)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A08)
+                                         Offset:    000AAB14
+                                         Size:      000004F4
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4078)  (next directory @00000558)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A18)
+                                         Offset:    000AB008
+                                         Size:      00000388
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4079)  (next directory @00000570)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A28)
+                                         Offset:    000AB390
+                                         Size:      00000388
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4080)  (next directory @00000588)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A38)
+                                         Offset:    000AB718
+                                         Size:      000003F0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4081)  (next directory @000005A0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A48)
+                                         Offset:    000ABB08
+                                         Size:      000003B0
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4082)  (next directory @000005B8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A58)
+                                         Offset:    000ABEB8
+                                         Size:      00000348
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4083)  (next directory @000005D0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A68)
+                                         Offset:    000AC200
+                                         Size:      0000031C
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4084)  (next directory @000005E8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A78)
+                                         Offset:    000AC51C
+                                         Size:      00000424
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4085)  (next directory @00000600)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A88)
+                                         Offset:    000AC940
+                                         Size:      0000011C
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4086)  (next directory @00000618)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000A98)
+                                         Offset:    000ACA5C
+                                         Size:      000000EC
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4087)  (next directory @00000630)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AA8)
+                                         Offset:    000ACB48
+                                         Size:      00000154
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4088)  (next directory @00000648)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AB8)
+                                         Offset:    000ACC9C
+                                         Size:      00000400
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4089)  (next directory @00000660)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AC8)
+                                         Offset:    000AD09C
+                                         Size:      00000394
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4090)  (next directory @00000678)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AD8)
+                                         Offset:    000AD430
+                                         Size:      00000408
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4091)  (next directory @00000690)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AE8)
+                                         Offset:    000AD838
+                                         Size:      00000188
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4092)  (next directory @000006A8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000AF8)
+                                         Offset:    000AD9C0
+                                         Size:      000000EC
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4093)  (next directory @000006C0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B08)
+                                         Offset:    000ADAAC
+                                         Size:      000001E4
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4094)  (next directory @000006D8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B18)
+                                         Offset:    000ADC90
+                                         Size:      00000344
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4095)  (next directory @000006F0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B28)
+                                         Offset:    000ADFD4
+                                         Size:      0000032C
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (4096)  (next directory @00000708)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B38)
+                                         Offset:    000AE300
+                                         Size:      00000314
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+type: RCData (10)  (next directory @000001F8)
+
+              [4 named entries, 0 ID entries]
+              DVCLAL  (next directory @00000720)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B48)
+                                         Offset:    000AE614
+                                         Size:      00000010
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              PACKAGEINFO  (next directory @00000738)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B58)
+                                         Offset:    000AE624
+                                         Size:      0000050C
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              TDM  (next directory @00000750)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B68)
+                                         Offset:    000AEB30
+                                         Size:      00001462
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              TLOGINDIALOG  (next directory @00000768)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B78)
+                                         Offset:    000AFF94
+                                         Size:      00000473
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+type: Group Cursor (12)  (next directory @00000228)
+
+              [0 named entries, 7 ID entries]
+              type: Unknown (32761)  (next directory @00000780)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B88)
+                                         Offset:    000B0408
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32762)  (next directory @00000798)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000B98)
+                                         Offset:    000B041C
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32763)  (next directory @000007B0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000BA8)
+                                         Offset:    000B0430
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32764)  (next directory @000007C8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000BB8)
+                                         Offset:    000B0444
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32765)  (next directory @000007E0)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000BC8)
+                                         Offset:    000B0458
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32766)  (next directory @000007F8)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000BD8)
+                                         Offset:    000B046C
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+              type: Unknown (32767)  (next directory @00000810)
+
+                                     [0 named entries, 1 ID entries]
+                                     type: Unknown (0)  (data @00000BE8)
+                                         Offset:    000B0480
+                                         Size:      00000014
+                                         Code Page: 00000000
+                                         Reserved:  00000000
+
+
+

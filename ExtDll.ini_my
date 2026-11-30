@@ -1,0 +1,2 @@
+[Settings]
+Connection   = "Provider=SQLOLEDB.1;Password=justsimplepassword;Persist Security Info=True;User ID=sa;Initial Catalog=cardsDBlocal;Data Source=RechkunovAA\SQLSRV2000"

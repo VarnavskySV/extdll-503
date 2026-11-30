@@ -1,0 +1,7 @@
+
+1.Запрос на состояние кода rep_get_card_info&pCode=Код&pUnit=Номер юнита
+ответ
+<?xml version='1.0' encoding="utf-8" ?><root xmlns:sql="urn:schemas-microsoft-com:xml-sql">
+  <info is_deleted="0" is_ejected="0" is_expire="0" is_exist="0" is_manager="0" id_discount="0" summa="Сумма чека в копейках" people="                                        " id_bonus="0" is_locked="0" reason_lock="                                        " disclimit="0" unpay="0" dopinfo="                                                                                                                                                                                                        " account="0"/>
+</root>
+2.

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CHECK stationcode="1" restaurantcode="343700002" cashservername="WIX_MID"  generateddatetime="2019-03-29T14:57:52" chmode="1" locale="1049" shiftdate="2019-03-29" shiftnum="7">
+<EXTINFO reservation="">
+
+<INTERFACES current="1000048">
+	<INTERFACE type="PDS" id="1000048" mode="1" interface="6">
+		<HOLDERS>
+			<ITEM cardcode="00102"/>
+		</HOLDERS>
+		<ALLCARDS>
+			<ITEM cardcode="00102"/>
+		</ALLCARDS>
+	</INTERFACE>
+</INTERFACES></EXTINFO>
+
+<CHECKDATA checknum="100065" printnum="1" fiscdocnum="0" delprintnum="0" delfiscdocnum="0" extfiscid="" tablename="9000" startservice="2019-03-29T13:23:03" closedatetime="2019-03-29T14:57:52" ordernum="1044/1" guests="1" orderguid="{47B528C9-2A46-470E-A22C-6A43B000A57C}" checkguid="{9BB6D89A-8447-4189-8224-03795126ADAC}" order_cat="1" order_type="9001" persistentcomment="">
+	<CHECKPERSONS count="1">
+		<PERSON id="{7B510BC7-3443-49AF-8F4D-987AFCBC1118}" name="Delivery" code="9000" role="9"/>
+	</CHECKPERSONS>
+	<CHECKLINES count="1">
+		<LINE id="{646B713B-FCFA-4012-B36C-CAABEA4FD556}" code="3" name="Тубургер" uni="4" type="dish" price="380" categ_id="" servprint_id="" quantity="1" sum="380">
+			<LINETAXES count="1">
+				<TAX id="{34694A49-F862-4D07-9ACD-5EECF76E1B6E}" sum="34.55"/>
+			</LINETAXES>
+			<LINEPAYMENTS>
+				<LINEPAYMENT id="{585460AC-B8D1-4CFD-B32F-F8AE344EA119}" sum="380"/>
+			</LINEPAYMENTS>
+		</LINE>
+	</CHECKLINES>
+	<CHECKCATEGS count="1">
+		<CATEG id="0" code="0" name="" sum="380" discsum="0"/>
+	</CHECKCATEGS>
+	<CHECKPAYMENTS count="1">
+		<PAYMENT id="{585460AC-B8D1-4CFD-B32F-F8AE344EA119}" code="951" name="Оплата на номер" uni="101" paytype="3" interface="6" cardcode="00102" account="5294539" ownerinfo="hotel33 andy                           " exttransactioninfo="" bsum="380" sum="380"/>
+	</CHECKPAYMENTS>
+	<CHECKTAXES count="1">
+		<TAX id="{34694A49-F862-4D07-9ACD-5EECF76E1B6E}" code="1" rate="10" sum="34.55" name="НДС"/>
+	</CHECKTAXES>
+</CHECKDATA>
+</CHECK>
